@@ -10,7 +10,7 @@
 
 ## GitHub Pages-এ প্রকাশ করুন
 
-1. ZIP খুলে index.html, app.js, config.js ও profile.jpg আপনার GitHub repository-র main branch-এর মূল ফোল্ডারে আপলোড করুন। setup.sql ও এই নির্দেশিকা ওয়েবসাইট চালাতে আপলোড করার প্রয়োজন নেই।
+1. ZIP খুলে index.html, app.js, config.js , profile.jpg এবং তিনটি .webp ছবি আপনার GitHub repository-র main branch-এর মূল ফোল্ডারে আপলোড করুন। setup.sql ও এই নির্দেশিকা ওয়েবসাইট চালাতে আপলোড করার প্রয়োজন নেই।
 2. Repository-র Settings → Pages → Build and deployment-এ Deploy from a branch বেছে main ও /(root) নির্বাচন করে Save করুন।
 3. Pages-এ দেখানো লিংক খুলে Username ও Password দিয়ে লগইন করুন। “নতুন নোট” থেকে শিরোনাম ও লেখা দিয়ে সংরক্ষণ করুন। প্রতিটি নোটের নিচে সম্পাদনা ও মোছার বোতাম আছে।
 4. যাচাই করতে লগআউট করে আবার লগইন করুন। সংরক্ষিত নোট ফিরে আসবে। ব্রাউজার রিফ্রেশ বা সেশনের মেয়াদ শেষ হলে আবার লগইন করতে হবে।

@@ -4,7 +4,7 @@ window.notebook = {
   business: "ভায়া",
   location: "লক্ষ্মীপুর, বাংলাদেশ",
   education: "লক্ষ্মীপুর সরকারি কলেজ · ২০২১ থেকে",
-  username: "",
+  username: "Vaya",
   loginEmail: "",
   projectUrl: "",
   publishableKey: ""
